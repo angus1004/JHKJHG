@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>餐點訂購</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="nav-container"></div>
+
+<div class="content">
+
+    <h1>🦀 萬里蟹海鮮訂購 🦀</h1>
+
+    <div class="order-box">
+
+        <form
+            id="orderForm"
+            action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfHFpmLKk52NFBv4aEDiOrZSQnEmfiztxe_dHBCKf1UPuS25g/formResponse"
+            method="POST"
+            target="hidden_iframe"
+        >
+
+            <table class="order-table">
+                <thead>
+                    <tr>
+                        <th>商品圖片</th>
+                        <th>品名</th>
+                        <th>價格</th>
+                        <th>數量</th>
+                        <th>小計</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>
+                            <img src="images/Three point crab.jpg" alt="三點蟹">
+                        </td>
+                        <td>三點蟹</td>
+                        <td class="price">680</td>
+                        <td>
+                            <input
+                                type="number"
+                                min="0"
+                                value="0"
+                                class="qty"
+                                name="entry.1259994163"
+                            >
+                        </td>
+                        <td class="subtotal">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img src="images/flower crab.jpg" alt="花蟹">
+                        </td>
+                        <td>花蟹</td>
+                        <td class="price">880</td>
+                        <td>
+                            <input
+                                type="number"
+                                min="0"
+                                value="0"
+                                class="qty"
+                                name="entry.1932964620"
+                            >
+                        </td>
+                        <td class="subtotal">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img src="images/stone crab.jpg" alt="石蟳">
+                        </td>
+                        <td>石蟳</td>
+                        <td class="price">750</td>
+                        <td>
+                            <input
+                                type="number"
+                                min="0"
+                                value="0"
+                                class="qty"
+                                name="entry.2119638628"
+                            >
+                        </td>
+                        <td class="subtotal">0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- 總金額 -->
+            <div class="total-area">
+                訂單總計：NT$ <span id="totalPrice">0</span>
+            </div>
+
+            <!-- Google Sheet 總金額欄位 -->
+            <input
+                type="hidden"
+                id="formTotal"
+                name="entry.2039944079"
+            >
+
+            <!-- 顧客資料 -->
+            <div class="customer-form">
+
+                <label>顧客姓名</label>
+                <input
+                    type="text"
+                    required
+                    name="entry.206376258"
+                >
+
+                <label>聯絡電話</label>
+                <input
+                    type="tel"
+                    required
+                    name="entry.191989755"
+                >
+
+                <label>電子郵件</label>
+                <input
+                    type="email"
+                    required
+                    name="entry.874251165"
+                >
+
+                <label>配送地址</label>
+                <input
+                    type="text"
+                    required
+                    name="entry.519343052"
+                >
+
+                <label>付款方式</label>
+                <select
+                    required
+                    name="entry.2011349931"
+                >
+                    <option value="">請選擇付款方式</option>
+                    <option>信用卡付款</option>
+                    <option>銀行匯款</option>
+                    <option>貨到付款</option>
+                </select>
+
+                <label>備註</label>
+                <textarea
+                    rows="4"
+                    name="entry.1368786148"
+                ></textarea>
+
+                <button type="submit">
+                    🦀 立即送出訂單
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div class="footer"></div>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+
+<script src="main.js"></script>
+<script src="order.js"></script>
+
+</body>
+</html>
